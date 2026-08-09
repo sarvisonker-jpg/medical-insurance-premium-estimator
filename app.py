@@ -9,11 +9,24 @@ st.title("Medical Insurance Premium Estimator")
 
 st.write("Enter the details below to estimate medical insurance charges.")
 
-age = st.number_input("Age", min_value=18, max_value=100, value=30)
+age = st.number_input(
+    "Age",
+    min_value=18,
+    max_value=100,
+    value=30
+)
 
-sex = st.selectbox("Sex", ["male", "female"])
+sex = st.selectbox(
+    "Sex",
+    ["male", "female"]
+)
 
-bmi = st.number_input("BMI", min_value=10.0, max_value=60.0, value=25.5)
+bmi = st.number_input(
+    "BMI",
+    min_value=10.0,
+    max_value=60.0,
+    value=25.5
+)
 
 children = st.number_input(
     "Number of Children",
@@ -22,7 +35,10 @@ children = st.number_input(
     value=1
 )
 
-smoker = st.selectbox("Smoking Status", ["no", "yes"])
+smoker = st.selectbox(
+    "Smoking Status",
+    ["no", "yes"]
+)
 
 region = st.selectbox(
     "Region",
